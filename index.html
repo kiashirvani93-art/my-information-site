@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b12">
+  <title>اطلاعات من | My Information</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">MI</span><span>اطلاعات <b>من</b></span></a>
+    <nav id="nav">
+      <a class="nav-link active" href="#home">خانه</a>
+      <a class="nav-link" href="#myLists">فهرست‌های من</a>
+      <a class="nav-link" href="#guide">راهنما</a>
+      <a class="nav-link" href="#contact">تماس با ما</a>
+    </nav>
+    <button class="mobile-menu" id="mobileMenu" aria-label="باز کردن منو">☰</button>
+  </header>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> وب‌سایت شخصی من</div>
+        <h1>سلام! به دنیای<br><span>اطلاعات من</span> خوش آمدی.</h1>
+        <p id="heroBio">اینجا می‌تونی فهرست‌های خودت رو بسازی و اطلاعاتت رو مرتب نگه داری.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#myLists">رفتن به فهرست‌ها <span>←</span></a></div>
+        <div class="hero-card">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="avatar" id="avatar">👤</div>
+          <div class="floating-tag tag-top">✦ خوش اومدی</div>
+          <div class="floating-tag tag-bottom"><span class="online-dot"></span> در حال ساخت دنیای خودم</div>
+          <div class="hero-card-bottom"><span>MY PROFILE</span><span>01 / 01</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="myLists">
+      <div class="section-heading"><div><div class="eyebrow">MY COLLECTIONS</div><h2>فهرست‌ها و <span>اطلاعات من</span></h2></div><p>فهرست بساز و اطلاعات دلخواهت را داخل آن‌ها مرتب کن.</p></div>
+      <div class="manager-layout">
+        <div class="manager-panel">
+          <h3>＋ ساخت فهرست جدید</h3>
+          <form id="listForm" class="manager-form">
+            <label>اسم فهرست<input id="listName" maxlength="45" required placeholder="مثلاً بازی‌های مورد علاقه"></label>
+            <label>توضیح کوتاه (اختیاری)<input id="listDescription" maxlength="100" placeholder="توضیحی درباره این فهرست"></label>
+            <button class="primary-btn" type="submit">ساخت فهرست</button>
+          </form>
+        </div>
+        <div class="manager-panel">
+          <h3>✦ اضافه کردن اطلاعات</h3>
+          <form id="itemForm" class="manager-form">
+            <label>عنوان اطلاعات<input id="itemTitle" maxlength="70" required placeholder="مثلاً Minecraft"></label>
+            <label>عکس<input id="itemImage" type="file" accept="image/*"></label>
+            <div class="image-preview" id="imagePreview">پیش‌نمایش عکس</div>
+            <label>توضیحات یا اطلاعات<textarea id="itemDetails" rows="5" maxlength="10000" required placeholder="اطلاعات موردنظرت را اینجا بنویس..."></textarea></label>
+            <label>این اطلاعات داخل کدام فهرست باشد؟<select id="itemList" required><option value="">اول یک فهرست بساز</option></select></label>
+            <button class="primary-btn" type="submit">＋ ذخیره اطلاعات</button>
+            <p class="form-help">عکس‌ها و نوشته‌ها فقط در همین مرورگر ذخیره می‌شوند. بهتر است عکس خیلی حجیم نباشد (حداکثر ۱٫۵ مگابایت).</p>
+          </form>
+        </div>
+      </div>
+      <div class="collection-toolbar"><div><h3>فهرست‌های ساخته‌شده</h3><p>برای دیدن اطلاعات هر فهرست، روی آن بزن.</p></div><span class="collection-count" id="collectionCount">۰ فهرست</span></div>
+      <div class="list-tabs" id="listTabs"><p class="empty-state">هنوز فهرستی نساخته‌ای. از کادر بالا اولین فهرستت را بساز.</p></div>
+      <div class="collection-content" id="collectionContent"></div>
+    </section>
+    <section class="section" id="gallery">
+      <div class="section-heading"><div><div class="eyebrow">MY MOMENTS</div><h2>گالری <span>من</span></h2></div><p>تصاویر و لحظه‌های منتخب من.</p></div>
+      <div class="gallery-grid" id="galleryGrid"><div class="gallery-tile tile-one"><span>تصویر شماره ۱</span><b>✦</b></div><div class="gallery-tile tile-two"><span>تصویر شماره ۲</span><b>◈</b></div><div class="gallery-tile tile-three"><span>تصویر شماره ۳</span><b>▧</b></div></div>
+      <p class="hint">برای نمایش عکس‌ها و توضیحات کامل، از فهرست‌های بالاتر استفاده کن.</p>
+    </section>
+    <section class="section guide-section" id="guide">
+      <div class="section-heading"><div><div class="eyebrow">HOW TO USE</div><h2>راهنمای <span>استفاده از سایت</span></h2></div><p>با چند قدم ساده، اطلاعاتت را مرتب و همیشه در دسترس نگه دار.</p></div>
+      <div class="guide-grid">
+        <article class="guide-card"><span class="guide-number">01</span><div class="guide-icon">▤</div><h3>ساخت فهرست</h3><p>در بخش «ساخت فهرست جدید»، یک اسم دلخواه برای فهرستت بنویس؛ مثلاً «بازی‌ها»، «کامپیوتر» یا «آموزش‌ها». در صورت تمایل توضیح کوتاهی هم اضافه کن و روی ساخت فهرست بزن.</p></article>
+        <article class="guide-card"><span class="guide-number">02</span><div class="guide-icon">＋</div><h3>اضافه کردن اطلاعات</h3><p>عنوان اطلاعات را وارد کن، در صورت نیاز از کامپیوتر عکس انتخاب کن، توضیحات کامل را بنویس و از فهرست کشویی مشخص کن که این مورد داخل کدام فهرست ذخیره شود. سپس «ذخیره اطلاعات» را بزن.</p></article>
+        <article class="guide-card"><span class="guide-number">03</span><div class="guide-icon">▣</div><h3>مشاهده فهرست‌ها</h3><p>از قسمت «فهرست‌های ساخته‌شده»، روی اسم هر فهرست بزن تا موارد داخل آن نمایش داده شوند. تعداد کنار اسم فهرست، تعداد اطلاعات ذخیره‌شده را نشان می‌دهد.</p></article>
+        <article class="guide-card"><span class="guide-number">04</span><div class="guide-icon">⌕</div><h3>دیدن توضیحات کامل</h3><p>روی «مشاهده کامل» بزن تا عکس، عنوان و تمام توضیحات آن اطلاعات را در پنجره جداگانه ببینی. متن طولانی هم کامل نمایش داده می‌شود.</p></article>
+        <article class="guide-card"><span class="guide-number">05</span><div class="guide-icon">✎</div><h3>ویرایش یا حذف</h3><p>برای تغییر عنوان یا توضیحات یک مورد، «ویرایش» را انتخاب کن. برای حذف یک مورد یا یک فهرست هم از دکمه حذف همان بخش استفاده کن؛ پیش از حذف، پیام تأیید نمایش داده می‌شود.</p></article>
+        <article class="guide-card"><span class="guide-number">06</span><div class="guide-icon">☁</div><h3>ذخیره اطلاعات</h3><p>اطلاعات در حافظه همین مرورگر و همین دستگاه ذخیره می‌شوند. پاک کردن داده‌های مرورگر یا استفاده از دستگاه دیگر ممکن است باعث در دسترس نبودن آن‌ها شود؛ پس از اطلاعات مهمت یک نسخه پشتیبان هم نگه دار.</p></article>
+      </div>
+      <div class="guide-tip"><span>✦ نکته مهم</span><p>برای اینکه عکس‌ها فضای زیادی اشغال نکنند، عکس‌های کم‌حجم انتخاب کن. اگر فهرستی نمی‌بینی، اول آن را از فرم «ساخت فهرست جدید» بساز؛ بعد می‌توانی اطلاعات را به آن اضافه کنی.</p></div>
+    </section>
+    <section class="section contact-section" id="contact">
+      <div><div class="eyebrow">CONTACT US</div><h2>تماس با <span>ما</span></h2><p>برای ارتباط، پیام خودت را از طریق فرم زیر آماده کن.</p></div>
+      <form class="contact-form" id="contactForm">
+        <label>نام شما<input id="contactName" type="text" maxlength="70" required placeholder="نام خودت را بنویس"></label>
+        <label>پیام شما<textarea id="contactMessage" rows="4" maxlength="2000" required placeholder="پیامت را اینجا بنویس..."></textarea></label>
+        <button class="primary-btn" type="submit">آماده‌سازی پیام</button>
+        <p class="contact-note" id="contactStatus" role="status">برای ارسال واقعی پیام، باید ایمیل مقصد یا سرویس فرم تماس تنظیم شود.</p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">MI</span><span>اطلاعات <b>من</b></span></a><span>ساخته‌شده با علاقه و خلاقیت ✦</span><span>© <span id="year"></span> MY INFORMATION</span></footer>
+  <div class="detail-backdrop" id="detailModal" aria-hidden="true">
+    <article class="detail-modal"><button class="close-btn detail-close" id="detailClose" aria-label="بستن">×</button><img id="detailImage" alt="" hidden><div class="detail-modal-body"><div class="eyebrow">FULL INFORMATION</div><h2 id="detailTitle"></h2><p id="detailText"></p></div></article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -98,10 +98,3 @@ $("itemForm").addEventListener("submit", event => {
   if (persistCollections()) { activeListId = list.id; $("itemForm").reset(); pendingImage = ""; $("imagePreview").textContent = "پیش‌نمایش عکس"; renderCollections(); } else { list.items.pop(); }
 });
 renderCollections();
-$("contactForm").addEventListener("submit", event => {
-  event.preventDefault(); const name = $("contactName").value.trim(), message = $("contactMessage").value.trim(); if (!name || !message) return;
-  const text = `نام: ${name}\\nپیام: ${message}`;
-  if (navigator.clipboard?.writeText) {
-    navigator.clipboard.writeText(text).then(() => { $("contactStatus").textContent = "متن پیام کپی شد. برای ارسال، آن را در راه ارتباطی موردنظر قرار بده."; }).catch(() => { $("contactStatus").textContent = "پیامت آماده است؛ اما برای ارسال آنلاین باید ایمیل مقصد یا سرویس فرم تماس تنظیم شود."; });
-  } else { $("contactStatus").textContent = "پیامت آماده است؛ برای ارسال آنلاین باید ایمیل مقصد یا سرویس فرم تماس تنظیم شود."; }
-});
